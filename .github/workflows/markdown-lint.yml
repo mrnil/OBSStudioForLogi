@@ -22,7 +22,7 @@ jobs:
       - name: Run rumdl
         # Pin both the action and the rumdl binary: the action installs the latest rumdl by
         # default, and a new release can add rules that fail CI on files nobody changed
-        uses: rvben/rumdl@v0.3.5
+        uses: rvben/rumdl@v0.3.9
         with:
           version: 0.3.5
           command: check
